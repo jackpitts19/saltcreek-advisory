@@ -35,39 +35,39 @@ export default function Contact() {
   };
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-[#161616]">
       {/* Header Section */}
-      <section className="bg-slate-900 text-white py-20">
+      <section className="bg-[#1e1e1e] text-[#f7f7f7] py-24 border-b border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold mb-4">Contact Us</h1>
-          <p className="text-xl text-slate-300 max-w-3xl">
+          <h1 className="text-5xl font-bold mb-6">Contact Us</h1>
+          <p className="text-xl text-[#a4a4a4] max-w-3xl leading-relaxed">
             Ready to explore what's next? Let's start a conversation.
           </p>
         </div>
       </section>
 
       {/* Contact Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid md:grid-cols-2 gap-12">
           {/* Contact Information */}
           <div>
-            <h2 className="text-3xl font-bold text-slate-900 mb-6">
+            <h2 className="text-4xl font-bold text-[#f7f7f7] mb-8">
               Get In Touch
             </h2>
-            <p className="text-lg text-slate-600 mb-8">
+            <p className="text-lg text-[#a4a4a4] mb-10 leading-relaxed">
               Whether you're a business owner exploring succession options or a PE firm
               seeking strategic opportunities, we begin by learning your story and
               understanding what matters most to you.
             </p>
 
-            <div className="space-y-6">
+            <div className="space-y-8">
               <div className="flex items-start">
-                <div className="text-slate-900 text-2xl mr-4">📧</div>
+                <div className="text-[#f7f5f2] text-xl mr-4 mt-1">@</div>
                 <div>
-                  <h3 className="font-semibold text-slate-900 mb-1">Email</h3>
+                  <h3 className="font-semibold text-[#f7f7f7] mb-2 text-lg">Email</h3>
                   <a
                     href="mailto:jack@saltcreekadvisory.com"
-                    className="text-slate-600 hover:text-slate-900"
+                    className="text-[#a4a4a4] hover:text-[#f7f7f7] transition-colors"
                   >
                     jack@saltcreekadvisory.com
                   </a>
@@ -75,21 +75,21 @@ export default function Contact() {
               </div>
 
               <div className="flex items-start">
-                <div className="text-slate-900 text-2xl mr-4">📍</div>
+                <div className="text-[#f7f5f2] text-xl mr-4 mt-1">📍</div>
                 <div>
-                  <h3 className="font-semibold text-slate-900 mb-1">Location</h3>
-                  <p className="text-slate-600">
+                  <h3 className="font-semibold text-[#f7f7f7] mb-2 text-lg">Location</h3>
+                  <p className="text-[#a4a4a4]">
                     La Grange Park, Illinois
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="mt-8 p-6 bg-slate-50 rounded-lg">
-              <h3 className="font-semibold text-slate-900 mb-2">
+            <div className="mt-12 p-8 bg-[#1e1e1e] rounded-lg border border-[#2a2a2a]">
+              <h3 className="font-semibold text-[#f7f7f7] mb-3 text-lg">
                 Confidential Inquiries
               </h3>
-              <p className="text-slate-600 text-sm">
+              <p className="text-[#a4a4a4] leading-relaxed">
                 All communications are treated with the strictest confidence.
                 We understand the sensitive nature of M&A discussions and maintain
                 appropriate confidentiality protocols.
@@ -98,19 +98,19 @@ export default function Contact() {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-slate-50 p-8 rounded-lg">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">
+          <div className="bg-[#1e1e1e] p-10 rounded-lg border border-[#2a2a2a]">
+            <h2 className="text-2xl font-bold text-[#f7f7f7] mb-8">
               Send Us a Message
             </h2>
 
             {submitted ? (
-              <div className="bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-lg">
+              <div className="bg-[#1a3a1a] border border-[#2a5a2a] text-[#90ee90] px-6 py-4 rounded-lg">
                 Thank you for your message! We'll get back to you soon.
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-1">
+                  <label htmlFor="name" className="block text-sm font-medium text-[#f7f7f7] mb-2">
                     Name *
                   </label>
                   <input
@@ -120,12 +120,12 @@ export default function Contact() {
                     required
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-900 focus:border-transparent"
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-1">
+                  <label htmlFor="email" className="block text-sm font-medium text-[#f7f7f7] mb-2">
                     Email *
                   </label>
                   <input
@@ -135,12 +135,12 @@ export default function Contact() {
                     required
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-900 focus:border-transparent"
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="company" className="block text-sm font-medium text-slate-700 mb-1">
+                  <label htmlFor="company" className="block text-sm font-medium text-[#f7f7f7] mb-2">
                     Company
                   </label>
                   <input
@@ -149,12 +149,12 @@ export default function Contact() {
                     name="company"
                     value={formData.company}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-900 focus:border-transparent"
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="phone" className="block text-sm font-medium text-slate-700 mb-1">
+                  <label htmlFor="phone" className="block text-sm font-medium text-[#f7f7f7] mb-2">
                     Phone
                   </label>
                   <input
@@ -163,12 +163,12 @@ export default function Contact() {
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-900 focus:border-transparent"
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-1">
+                  <label htmlFor="message" className="block text-sm font-medium text-[#f7f7f7] mb-2">
                     Message *
                   </label>
                   <textarea
@@ -178,18 +178,18 @@ export default function Contact() {
                     rows={5}
                     value={formData.message}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-900 focus:border-transparent"
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full bg-slate-900 text-white py-3 px-6 rounded-lg font-medium hover:bg-slate-800 transition-colors"
+                  className="w-full bg-[#f7f5f2] text-[#161616] py-3 px-6 rounded-md font-medium hover:bg-[#e8e6e3] transition-colors"
                 >
                   Send Message
                 </button>
 
-                <p className="text-xs text-slate-500 text-center">
+                <p className="text-xs text-[#a4a4a4] text-center">
                   Note: Form submission currently logs to console. Backend integration needed for production.
                 </p>
               </form>

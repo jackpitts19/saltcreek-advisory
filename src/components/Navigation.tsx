@@ -9,8 +9,7 @@ export default function Navigation() {
   const navItems = [
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
-    { name: 'Services', href: '/services' },
-    { name: 'Team', href: '/team' },
+    { name: 'Our Process', href: '/our-process' },
     { name: 'Contact', href: '/contact' },
   ];
 

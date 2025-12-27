@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Salt Creek Advisory - M&A Advisory Services",
-  description: "Expert M&A advisory services for mergers, acquisitions, and strategic transactions",
+  title: "Salt Creek Advisory - Succession Planning & Exit Advisory",
+  description: "Honest guidance. Midwest roots. A trusted path to what's next. Succession planning and exit advisory services for business owners.",
 };
 
 export default function RootLayout({

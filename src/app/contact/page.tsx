@@ -65,23 +65,10 @@ export default function Contact() {
                 <div>
                   <h3 className="font-semibold text-slate-900 mb-1">Email</h3>
                   <a
-                    href="mailto:info@saltcreekadvisory.com"
+                    href="mailto:jack@saltcreekadvisory.com"
                     className="text-slate-600 hover:text-slate-900"
                   >
-                    info@saltcreekadvisory.com
-                  </a>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="text-slate-900 text-2xl mr-4">📞</div>
-                <div>
-                  <h3 className="font-semibold text-slate-900 mb-1">Phone</h3>
-                  <a
-                    href="tel:+15551234567"
-                    className="text-slate-600 hover:text-slate-900"
-                  >
-                    +1 (555) 123-4567
+                    jack@saltcreekadvisory.com
                   </a>
                 </div>
               </div>
@@ -89,22 +76,9 @@ export default function Contact() {
               <div className="flex items-start">
                 <div className="text-slate-900 text-2xl mr-4">📍</div>
                 <div>
-                  <h3 className="font-semibold text-slate-900 mb-1">Office</h3>
+                  <h3 className="font-semibold text-slate-900 mb-1">Location</h3>
                   <p className="text-slate-600">
-                    123 Business Boulevard<br />
-                    Suite 500<br />
-                    Chicago, IL 60601
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="text-slate-900 text-2xl mr-4">⏰</div>
-                <div>
-                  <h3 className="font-semibold text-slate-900 mb-1">Hours</h3>
-                  <p className="text-slate-600">
-                    Monday - Friday: 9:00 AM - 6:00 PM<br />
-                    Saturday - Sunday: Closed
+                    La Grange Park, Illinois
                   </p>
                 </div>
               </div>

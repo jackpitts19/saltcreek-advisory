@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'About Us - Salt Creek Advisory',
-  description: 'Learn about Salt Creek Advisory and our commitment to excellence in M&A advisory services',
+  description: 'Learn about Salt Creek Advisory and our commitment to honest guidance and succession planning',
 };
 
 export default function About() {
@@ -13,7 +13,7 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-4xl font-bold mb-4">About Salt Creek Advisory</h1>
           <p className="text-xl text-slate-300 max-w-3xl">
-            A trusted partner in mergers, acquisitions, and strategic transactions
+            Honest guidance. Midwest roots. A trusted path to what's next.
           </p>
         </div>
       </section>
@@ -22,40 +22,40 @@ export default function About() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Mission</h2>
+            <h2 className="text-3xl font-bold text-slate-900 mb-6">Who We Are</h2>
             <p className="text-lg text-slate-600 mb-4">
-              At Salt Creek Advisory, we are dedicated to delivering exceptional M&A
-              advisory services that help our clients achieve their strategic objectives
-              and maximize transaction value.
+              Salt Creek Advisory provides succession planning and exit advisory services
+              for business owners. Based in La Grange Park, Illinois, we're grounded in
+              Midwest values and committed to providing straightforward, honest counsel.
             </p>
             <p className="text-lg text-slate-600">
-              We combine deep industry expertise, rigorous financial analysis, and
-              strategic insight to guide clients through complex transactions with
-              confidence and clarity.
+              We facilitate mergers and acquisitions transactions — including whole and
+              partial sales, strategic transactions, and private equity partnerships —
+              helping you navigate the path forward with integrity and trust.
             </p>
           </div>
           <div className="bg-slate-50 p-8 rounded-lg">
-            <h3 className="text-2xl font-semibold text-slate-900 mb-6">Our Values</h3>
+            <h3 className="text-2xl font-semibold text-slate-900 mb-6">What Makes Us Different</h3>
             <ul className="space-y-4">
               <li className="flex items-start">
                 <span className="text-slate-900 text-2xl mr-3">✓</span>
                 <div>
-                  <strong className="text-slate-900">Integrity:</strong>
-                  <span className="text-slate-600"> We operate with the highest ethical standards</span>
+                  <strong className="text-slate-900">Neutral Facilitation:</strong>
+                  <span className="text-slate-600"> We don't represent the buyer or the seller — we facilitate with integrity</span>
                 </div>
               </li>
               <li className="flex items-start">
                 <span className="text-slate-900 text-2xl mr-3">✓</span>
                 <div>
-                  <strong className="text-slate-900">Excellence:</strong>
-                  <span className="text-slate-600"> We strive for exceptional results in every engagement</span>
+                  <strong className="text-slate-900">Midwest Values:</strong>
+                  <span className="text-slate-600"> Straightforward, honest guidance rooted in our regional identity</span>
                 </div>
               </li>
               <li className="flex items-start">
                 <span className="text-slate-900 text-2xl mr-3">✓</span>
                 <div>
-                  <strong className="text-slate-900">Partnership:</strong>
-                  <span className="text-slate-600"> We build lasting relationships with our clients</span>
+                  <strong className="text-slate-900">Intentional Connections:</strong>
+                  <span className="text-slate-600"> Quality over volume, based on shared values and genuine interest</span>
                 </div>
               </li>
             </ul>
@@ -63,24 +63,31 @@ export default function About() {
         </div>
       </section>
 
-      {/* Experience Section */}
+      {/* Our Commitment */}
       <section className="bg-slate-50 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">
-            Our Expertise
+          <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
+            Our Commitment
           </h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="text-4xl font-bold text-slate-900 mb-2">50+</div>
-              <p className="text-lg text-slate-600">Transactions Completed</p>
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <h3 className="text-xl font-semibold text-slate-900 mb-3">
+                For Business Owners
+              </h3>
+              <p className="text-slate-600">
+                We protect your legacy and support your team's future. Every
+                transaction is handled with care, ensuring smooth transitions that
+                honor what you've built.
+              </p>
             </div>
-            <div className="text-center">
-              <div className="text-4xl font-bold text-slate-900 mb-2">$2B+</div>
-              <p className="text-lg text-slate-600">Transaction Value</p>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl font-bold text-slate-900 mb-2">15+</div>
-              <p className="text-lg text-slate-600">Industries Served</p>
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <h3 className="text-xl font-semibold text-slate-900 mb-3">
+                For PE Firms
+              </h3>
+              <p className="text-slate-600">
+                We provide thoughtful introductions with real alignment, building
+                partnerships based on trust and shared values — not just transactions.
+              </p>
             </div>
           </div>
         </div>
@@ -88,42 +95,36 @@ export default function About() {
 
       {/* Approach Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h2 className="text-3xl font-bold text-slate-900 mb-8">Our Approach</h2>
-        <div className="grid md:grid-cols-2 gap-8">
+        <h2 className="text-3xl font-bold text-slate-900 mb-8">How We Work</h2>
+        <div className="grid md:grid-cols-3 gap-8">
           <div className="bg-white border border-slate-200 p-6 rounded-lg">
+            <div className="text-4xl mb-4">👂</div>
             <h3 className="text-xl font-semibold text-slate-900 mb-3">
-              Client-Centric Focus
+              We Listen First
             </h3>
             <p className="text-slate-600">
-              We take the time to understand your unique business, objectives, and
-              challenges to provide tailored advisory services that align with your goals.
+              Understanding your story, priorities, and timeline is where every
+              successful engagement begins.
             </p>
           </div>
           <div className="bg-white border border-slate-200 p-6 rounded-lg">
+            <div className="text-4xl mb-4">🔍</div>
             <h3 className="text-xl font-semibold text-slate-900 mb-3">
-              Comprehensive Analysis
+              Clear Communication
             </h3>
             <p className="text-slate-600">
-              Our team conducts thorough market research, financial modeling, and
-              strategic analysis to ensure informed decision-making throughout the process.
+              We ensure everyone's priorities are heard and communication stays
+              clear throughout, keeping momentum steady.
             </p>
           </div>
           <div className="bg-white border border-slate-200 p-6 rounded-lg">
-            <h3 className="text-xl font-semibold text-slate-900 mb-3">
-              Strategic Execution
-            </h3>
-            <p className="text-slate-600">
-              We manage every aspect of the transaction process with precision and
-              expertise, from initial strategy to final closing.
-            </p>
-          </div>
-          <div className="bg-white border border-slate-200 p-6 rounded-lg">
+            <div className="text-4xl mb-4">🤝</div>
             <h3 className="text-xl font-semibold text-slate-900 mb-3">
               Long-Term Partnership
             </h3>
             <p className="text-slate-600">
-              Our commitment extends beyond the transaction. We build lasting relationships
-              and remain a trusted advisor for future strategic initiatives.
+              We stay involved through closing and beyond, building relationships
+              that last well past the transaction.
             </p>
           </div>
         </div>

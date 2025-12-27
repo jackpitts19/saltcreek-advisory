@@ -41,12 +41,12 @@ export default function OurProcess() {
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-[#161616]">
       {/* Header Section */}
-      <section className="bg-slate-900 text-white py-20">
+      <section className="bg-[#1e1e1e] text-[#f7f7f7] py-24 border-b border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold mb-4">Our Process</h1>
-          <p className="text-xl text-slate-300 max-w-3xl">
+          <h1 className="text-5xl font-bold mb-6">Our Process</h1>
+          <p className="text-xl text-[#a4a4a4] max-w-3xl leading-relaxed">
             A relationship-centered approach to facilitate M&A transactions
             and succession planning
           </p>
@@ -55,17 +55,17 @@ export default function OurProcess() {
 
       {/* Key Philosophy */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="bg-slate-50 p-8 rounded-lg mb-16">
-          <h2 className="text-2xl font-semibold text-slate-900 mb-4">
+        <div className="bg-[#1e1e1e] p-10 rounded-lg border border-[#2a2a2a] mb-16">
+          <h2 className="text-2xl font-semibold text-[#f7f7f7] mb-6">
             Our Approach
           </h2>
-          <p className="text-lg text-slate-600 mb-4">
+          <p className="text-lg text-[#a4a4a4] mb-6 leading-relaxed">
             Salt Creek Advisory employs a relationship-centered approach to facilitate
             M&A transactions. We serve both business owners exploring succession and
             private equity firms seeking opportunities.
           </p>
-          <p className="text-lg text-slate-600">
-            <strong className="text-slate-900">Important:</strong> We do not represent
+          <p className="text-lg text-[#a4a4a4] leading-relaxed">
+            <strong className="text-[#f7f7f7]">Important:</strong> We do not represent
             the buyer or the seller. We facilitate whole and partial sales, strategic
             transactions, and private equity partnerships while maintaining neutrality
             throughout the process.
@@ -73,7 +73,7 @@ export default function OurProcess() {
         </div>
 
         {/* Five Steps */}
-        <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">
+        <h2 className="text-4xl font-bold text-[#f7f7f7] mb-16 text-center">
           Our Five-Step Process
         </h2>
 
@@ -85,23 +85,23 @@ export default function OurProcess() {
             >
               {/* Step Number */}
               <div className="flex-shrink-0">
-                <div className="w-16 h-16 bg-slate-900 text-white rounded-full flex items-center justify-center text-2xl font-bold">
+                <div className="w-16 h-16 bg-[#f7f5f2] text-[#161616] rounded-full flex items-center justify-center text-2xl font-bold">
                   {step.number}
                 </div>
               </div>
 
               {/* Step Content */}
               <div className="flex-1">
-                <h3 className="text-2xl font-semibold text-slate-900 mb-3">
+                <h3 className="text-2xl font-semibold text-[#f7f7f7] mb-3">
                   {step.title}
                 </h3>
-                <p className="text-lg text-slate-600">
+                <p className="text-lg text-[#a4a4a4] leading-relaxed">
                   {step.description}
                 </p>
 
                 {/* Connector Line */}
                 {index < steps.length - 1 && (
-                  <div className="w-1 h-12 bg-slate-200 ml-7 mt-6"></div>
+                  <div className="w-1 h-12 bg-[#2a2a2a] ml-7 mt-6"></div>
                 )}
               </div>
             </div>
@@ -110,54 +110,54 @@ export default function OurProcess() {
       </section>
 
       {/* Who We Work With */}
-      <section className="bg-slate-50 py-16">
+      <section className="bg-[#1a1a1a] py-20 border-y border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">
+          <h2 className="text-4xl font-bold text-[#f7f7f7] mb-16 text-center">
             Who We Work With
           </h2>
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-semibold text-slate-900 mb-4">
+          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div className="bg-[#1e1e1e] p-10 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-2xl font-semibold text-[#f7f7f7] mb-6">
                 For Business Owners
               </h3>
-              <ul className="space-y-3 text-slate-600">
+              <ul className="space-y-3 text-[#a4a4a4] text-lg">
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Whole and partial business sales</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Strategic transactions</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Private equity partnerships</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Succession planning</span>
                 </li>
               </ul>
             </div>
-            <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-semibold text-slate-900 mb-4">
+            <div className="bg-[#1e1e1e] p-10 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-2xl font-semibold text-[#f7f7f7] mb-6">
                 For Private Equity Firms
               </h3>
-              <ul className="space-y-3 text-slate-600">
+              <ul className="space-y-3 text-[#a4a4a4] text-lg">
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Thoughtful, targeted introductions</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Connections with real alignment</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Quality over volume approach</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-slate-900 mr-2">•</span>
+                  <span className="text-[#f7f5f2] mr-3">•</span>
                   <span>Partnership-focused relationships</span>
                 </li>
               </ul>
@@ -167,18 +167,18 @@ export default function OurProcess() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-slate-900 text-white py-16">
+      <section className="bg-[#1e1e1e] text-[#f7f7f7] py-20 border-t border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold mb-4">
+          <h2 className="text-4xl font-bold mb-6">
             Ready to Get Started?
           </h2>
-          <p className="text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-[#a4a4a4] mb-10 max-w-2xl mx-auto leading-relaxed">
             Let's begin by learning your story and understanding what matters
             most to you.
           </p>
           <Link
             href="/contact"
-            className="inline-block bg-white text-slate-900 px-8 py-3 rounded-lg font-medium hover:bg-slate-100 transition-colors"
+            className="inline-block bg-[#f7f5f2] text-[#161616] px-10 py-4 rounded-md font-medium hover:bg-[#e8e6e3] transition-colors text-lg"
           >
             Start a Conversation
           </Link>

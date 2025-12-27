@@ -41,7 +41,7 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-4xl font-bold mb-4">Contact Us</h1>
           <p className="text-xl text-slate-300 max-w-3xl">
-            Get in touch with our team to discuss your M&A advisory needs
+            Ready to explore what's next? Let's start a conversation.
           </p>
         </div>
       </section>
@@ -55,8 +55,9 @@ export default function Contact() {
               Get In Touch
             </h2>
             <p className="text-lg text-slate-600 mb-8">
-              Whether you're exploring strategic options, seeking advisory services,
-              or have questions about our capabilities, we're here to help.
+              Whether you're a business owner exploring succession options or a PE firm
+              seeking strategic opportunities, we begin by learning your story and
+              understanding what matters most to you.
             </p>
 
             <div className="space-y-6">

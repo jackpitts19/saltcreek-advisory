@@ -1,152 +1,122 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Our Team - Salt Creek Advisory',
-  description: 'Meet the experienced professionals at Salt Creek Advisory',
+  title: 'Team - Salt Creek Advisory',
+  description: 'Meet the team at Salt Creek Advisory',
 };
 
 export default function Team() {
-  const teamMembers = [
-    {
-      name: 'John Anderson',
-      title: 'Managing Partner',
-      bio: 'Over 20 years of experience in M&A advisory, specializing in middle-market transactions across multiple industries. Former investment banker with a focus on strategic acquisitions and divestitures.',
-      expertise: ['M&A Strategy', 'Deal Structuring', 'Valuations'],
-    },
-    {
-      name: 'Sarah Mitchell',
-      title: 'Senior Partner',
-      bio: '15 years of experience in financial advisory and corporate development. Extensive background in due diligence, financial modeling, and transaction execution for complex deals.',
-      expertise: ['Financial Analysis', 'Due Diligence', 'Integration Planning'],
-    },
-    {
-      name: 'Michael Chen',
-      title: 'Partner',
-      bio: '12 years of experience in M&A and strategic advisory. Expertise in technology and healthcare sectors with a track record of successful transactions ranging from $10M to $500M.',
-      expertise: ['Technology M&A', 'Healthcare Transactions', 'Strategic Planning'],
-    },
-    {
-      name: 'Emily Rodriguez',
-      title: 'Vice President',
-      bio: '10 years of experience in investment banking and corporate finance. Specializes in sell-side mandates and competitive auction processes for middle-market companies.',
-      expertise: ['Sell-Side Advisory', 'Marketing Strategy', 'Negotiations'],
-    },
-    {
-      name: 'David Thompson',
-      title: 'Vice President',
-      bio: '8 years of experience in M&A advisory and private equity. Strong background in financial modeling, valuation analysis, and transaction support across various industries.',
-      expertise: ['Financial Modeling', 'Valuations', 'Buy-Side Advisory'],
-    },
-    {
-      name: 'Jennifer Kim',
-      title: 'Director',
-      bio: '7 years of experience in M&A and strategic advisory. Focused on operational due diligence and post-merger integration planning to ensure successful transaction outcomes.',
-      expertise: ['Operational DD', 'Integration', 'Process Optimization'],
-    },
-  ];
-
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-[#161616]">
       {/* Header Section */}
-      <section className="bg-slate-900 text-white py-20">
+      <section className="bg-[#1e1e1e] text-[#f7f7f7] py-24 border-b border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold mb-4">Our Team</h1>
-          <p className="text-xl text-slate-300 max-w-3xl">
-            Experienced professionals dedicated to delivering exceptional M&A advisory services
+          <h1 className="text-5xl font-bold mb-6">Team</h1>
+          <p className="text-xl text-[#a4a4a4] max-w-3xl leading-relaxed">
+            Honest guidance rooted in Midwest values
           </p>
         </div>
       </section>
 
-      {/* Leadership Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h2 className="text-3xl font-bold text-slate-900 mb-4">Leadership Team</h2>
-        <p className="text-lg text-slate-600 mb-12 max-w-3xl">
-          Our leadership team brings decades of combined experience in M&A advisory,
-          investment banking, and strategic consulting across diverse industries and
-          transaction types.
-        </p>
-
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {teamMembers.map((member) => (
-            <div
-              key={member.name}
-              className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
-            >
+      {/* Main Content */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="max-w-4xl mx-auto">
+          {/* Profile Section */}
+          <div className="bg-[#1e1e1e] p-12 rounded-lg border border-[#2a2a2a] mb-16">
+            <div className="flex flex-col md:flex-row gap-8 items-start">
               {/* Placeholder Avatar */}
-              <div className="w-24 h-24 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center">
-                <span className="text-3xl text-slate-500">
-                  {member.name.split(' ').map(n => n[0]).join('')}
-                </span>
+              <div className="flex-shrink-0">
+                <div className="w-32 h-32 bg-[#2a2a2a] rounded-full flex items-center justify-center border-2 border-[#3a3a3a]">
+                  <span className="text-5xl text-[#a4a4a4]">J</span>
+                </div>
               </div>
 
-              <h3 className="text-xl font-semibold text-slate-900 text-center mb-1">
-                {member.name}
-              </h3>
-              <p className="text-slate-600 text-center mb-4 font-medium">
-                {member.title}
-              </p>
-              <p className="text-slate-600 text-sm mb-4">
-                {member.bio}
-              </p>
+              {/* Profile Content */}
+              <div className="flex-1">
+                <h2 className="text-3xl font-bold text-[#f7f7f7] mb-2">Jack</h2>
+                <p className="text-xl text-[#a4a4a4] mb-6">Founder</p>
 
-              <div className="border-t border-slate-200 pt-4">
-                <p className="text-sm font-semibold text-slate-900 mb-2">
-                  Areas of Expertise:
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {member.expertise.map((skill) => (
-                    <span
-                      key={skill}
-                      className="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full"
-                    >
-                      {skill}
-                    </span>
-                  ))}
+                <div className="space-y-4 text-[#a4a4a4] leading-relaxed">
+                  <p>
+                    Based in La Grange Park, Illinois, Salt Creek Advisory was founded on the
+                    principle that M&A transactions deserve better than the typical broker model.
+                  </p>
+                  <p>
+                    We provide neutral facilitation for business owners exploring succession
+                    planning and exit options, connecting them with private equity firms
+                    seeking thoughtful, aligned opportunities.
+                  </p>
+                  <p>
+                    Every engagement is built on Midwest values: straightforward communication,
+                    integrity, and a genuine commitment to understanding what matters most to you.
+                  </p>
+                </div>
+
+                <div className="mt-8 pt-6 border-t border-[#2a2a2a]">
+                  <a
+                    href="mailto:jack@saltcreekadvisory.com"
+                    className="text-[#f7f5f2] hover:text-[#f7f7f7] transition-colors inline-flex items-center"
+                  >
+                    <span className="mr-2">@</span>
+                    jack@saltcreekadvisory.com
+                  </a>
                 </div>
               </div>
             </div>
-          ))}
-        </div>
-      </section>
+          </div>
 
-      {/* Why Work With Us Section */}
-      <section className="bg-slate-50 py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-            Why Work With Our Team
-          </h2>
+          {/* Philosophy Section */}
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="text-4xl mb-4">🎓</div>
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                Deep Expertise
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                Neutral Facilitation
               </h3>
-              <p className="text-slate-600">
-                Our team brings extensive experience from top investment banks,
-                consulting firms, and corporate roles.
+              <p className="text-[#a4a4a4] leading-relaxed">
+                We don't represent the buyer or the seller. We facilitate transactions
+                with integrity, keeping everyone's priorities clear.
               </p>
             </div>
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="text-4xl mb-4">🤝</div>
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                Collaborative Approach
+
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                Midwest Values
               </h3>
-              <p className="text-slate-600">
-                We work closely with clients as true partners, ensuring alignment
-                and transparency throughout the process.
+              <p className="text-[#a4a4a4] leading-relaxed">
+                Straightforward, honest counsel rooted in our regional identity and
+                commitment to doing business the right way.
               </p>
             </div>
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="text-4xl mb-4">📊</div>
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                Proven Track Record
+
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                Long-Term Focus
               </h3>
-              <p className="text-slate-600">
-                Consistently delivering successful outcomes across a wide range
-                of transaction types and industries.
+              <p className="text-[#a4a4a4] leading-relaxed">
+                Building relationships that last well past the transaction, with
+                partnerships based on trust and shared values.
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="bg-[#1e1e1e] text-[#f7f7f7] py-20 border-t border-[#2a2a2a]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-4xl font-bold mb-6">
+            Let's Start a Conversation
+          </h2>
+          <p className="text-lg text-[#a4a4a4] mb-10 max-w-2xl mx-auto leading-relaxed">
+            Whether you're exploring succession options or seeking strategic introductions,
+            we begin by learning your story.
+          </p>
+          <Link
+            href="/contact"
+            className="inline-block bg-[#f7f5f2] text-[#161616] px-10 py-4 rounded-md font-medium hover:bg-[#e8e6e3] transition-colors text-lg"
+          >
+            Get in Touch
+          </Link>
         </div>
       </section>
     </div>

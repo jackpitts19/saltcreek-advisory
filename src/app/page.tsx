@@ -97,6 +97,49 @@ export default function Home() {
         </div>
       </section>
 
+      {/* AI + Personal Touch Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="bg-gradient-to-br from-[#1e1e1e] to-[#1a1a1a] p-12 rounded-lg border border-[#2a2a2a]">
+          <h2 className="text-4xl font-bold text-[#f7f7f7] mb-8 text-center">
+            Modern Technology Meets Human Connection
+          </h2>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h3 className="text-2xl font-semibold text-[#f7f7f7] mb-4">
+                The Power of AI
+              </h3>
+              <p className="text-[#b8b8b8] mb-4 leading-relaxed">
+                We leverage cutting-edge AI and data analytics to identify opportunities, streamline
+                due diligence, and match business owners with the right partners faster and more
+                accurately than traditional methods.
+              </p>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                Technology helps us analyze market trends, valuation multiples, and industry dynamics—providing
+                insights that inform better decision-making from day one.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-2xl font-semibold text-[#f7f7f7] mb-4">
+                The Personal Touch
+              </h3>
+              <p className="text-[#b8b8b8] mb-4 leading-relaxed">
+                But data alone doesn't close deals. Relationships do. Every transaction involves people with
+                unique stories, priorities, and concerns that can't be captured in a spreadsheet.
+              </p>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                That's why we combine technological efficiency with genuine human connection—taking time to understand
+                what matters most to you, building trust, and ensuring everyone feels heard throughout the process.
+              </p>
+            </div>
+          </div>
+          <div className="mt-10 text-center">
+            <p className="text-xl text-[#f7f5f2] font-semibold">
+              The result? Optimized outcomes for everyone involved.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <h2 className="text-4xl font-bold text-[#f7f7f7] mb-16 text-center">

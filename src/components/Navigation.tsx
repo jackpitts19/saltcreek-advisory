@@ -15,6 +15,8 @@ export default function Navigation() {
     { name: 'Services', href: '/services' },
     { name: 'Our Process', href: '/our-process' },
     { name: 'Team', href: '/team' },
+    { name: 'Podcast', href: '/podcast' },
+    { name: 'Insights', href: '/insights' },
     { name: 'Contact', href: '/contact' },
   ];
 

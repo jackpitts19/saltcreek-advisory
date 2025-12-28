@@ -133,6 +133,12 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
+                {error && (
+                  <div className="bg-[#3a1a1a] border border-[#5a2a2a] text-[#ff9090] px-6 py-4 rounded-lg">
+                    {error}
+                  </div>
+                )}
+
                 <div>
                   <label htmlFor="name" className="block text-sm font-medium text-[#f7f7f7] mb-2">
                     Name *
@@ -144,7 +150,8 @@ export default function Contact() {
                     required
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
+                    disabled={isSubmitting}
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all disabled:opacity-50"
                   />
                 </div>
 
@@ -159,7 +166,8 @@ export default function Contact() {
                     required
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
+                    disabled={isSubmitting}
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all disabled:opacity-50"
                   />
                 </div>
 
@@ -173,7 +181,8 @@ export default function Contact() {
                     name="company"
                     value={formData.company}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
+                    disabled={isSubmitting}
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all disabled:opacity-50"
                   />
                 </div>
 
@@ -187,7 +196,8 @@ export default function Contact() {
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
+                    disabled={isSubmitting}
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all disabled:opacity-50"
                   />
                 </div>
 
@@ -202,20 +212,18 @@ export default function Contact() {
                     rows={5}
                     value={formData.message}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all"
+                    disabled={isSubmitting}
+                    className="w-full px-4 py-3 bg-[#161616] border border-[#2a2a2a] text-[#f7f7f7] rounded-md focus:ring-2 focus:ring-[#f7f5f2] focus:border-transparent transition-all disabled:opacity-50"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full bg-[#f7f5f2] text-[#161616] py-3 px-6 rounded-md font-medium hover:bg-[#e8e6e3] transition-colors"
+                  disabled={isSubmitting}
+                  className="w-full bg-[#f7f5f2] text-[#161616] py-3 px-6 rounded-md font-medium hover:bg-[#e8e6e3] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  Send Message
+                  {isSubmitting ? 'Sending...' : 'Send Message'}
                 </button>
-
-                <p className="text-xs text-[#a4a4a4] text-center">
-                  Note: Form submission currently logs to console. Backend integration needed for production.
-                </p>
               </form>
             )}
           </div>

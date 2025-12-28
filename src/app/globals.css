@@ -4,7 +4,7 @@
   --background: #161616;
   --foreground: #f7f7f7;
   --accent-warm: #f7f5f2;
-  --text-secondary: #a4a4a4;
+  --text-secondary: #b8b8b8; /* Improved from #a4a4a4 for better contrast */
 }
 
 @theme inline {

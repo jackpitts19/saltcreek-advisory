@@ -97,6 +97,59 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonials Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <h2 className="text-4xl font-bold text-[#f7f7f7] mb-16 text-center">
+          What Our Clients Say
+        </h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+            <div className="mb-6">
+              <svg className="w-8 h-8 text-[#f7f5f2]" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+            </div>
+            <p className="text-[#a4a4a4] mb-6 leading-relaxed italic">
+              "Working with Salt Creek Advisory made what could have been an overwhelming process feel manageable and clear. Their neutral approach ensured both sides felt heard throughout."
+            </p>
+            <div className="border-t border-[#2a2a2a] pt-4">
+              <p className="text-[#f7f7f7] font-semibold">Business Owner</p>
+              <p className="text-[#a4a4a4] text-sm">Manufacturing Industry</p>
+            </div>
+          </div>
+
+          <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+            <div className="mb-6">
+              <svg className="w-8 h-8 text-[#f7f5f2]" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+            </div>
+            <p className="text-[#a4a4a4] mb-6 leading-relaxed italic">
+              "The quality of introductions has been outstanding. Every connection has been well-researched and truly aligned with our investment thesis. This is relationship-building, not just deal-making."
+            </p>
+            <div className="border-t border-[#2a2a2a] pt-4">
+              <p className="text-[#f7f7f7] font-semibold">Private Equity Partner</p>
+              <p className="text-[#a4a4a4] text-sm">Lower Middle Market Fund</p>
+            </div>
+          </div>
+
+          <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+            <div className="mb-6">
+              <svg className="w-8 h-8 text-[#f7f5f2]" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+            </div>
+            <p className="text-[#a4a4a4] mb-6 leading-relaxed italic">
+              "The Midwest values aren't just marketing—they showed up in every conversation. Straightforward communication, no games, and genuine care for protecting what we'd built over 30 years."
+            </p>
+            <div className="border-t border-[#2a2a2a] pt-4">
+              <p className="text-[#f7f7f7] font-semibold">Business Owner</p>
+              <p className="text-[#a4a4a4] text-sm">Distribution Company</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="bg-[#1e1e1e] text-[#f7f7f7] py-20 mt-16 border-t border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

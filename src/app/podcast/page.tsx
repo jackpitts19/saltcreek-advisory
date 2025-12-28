@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 };
 
 export default function Podcast() {
-  // TODO: Replace these with your actual podcast IDs/URLs
-  const SPOTIFY_SHOW_ID = 'your_spotify_show_id'; // Get from Spotify podcast URL
-  const APPLE_PODCAST_ID = 'your_apple_podcast_id'; // Get from Apple Podcasts URL
-  const YOUTUBE_CHANNEL_ID = 'your_youtube_channel_id'; // Or playlist ID
+  // Podcast platform IDs
+  const SPOTIFY_SHOW_ID = '4vUJmF28QI4N7WViFmFofH';
+  const APPLE_PODCAST_ID = '1853933144';
+  const YOUTUBE_CHANNEL_ID = 'UC0Oo8G_-OHHekbC5kpyIRBg';
 
   return (
     <div className="min-h-screen bg-[#161616]">
@@ -98,7 +98,7 @@ export default function Podcast() {
             </a>
 
             <a
-              href={`https://youtube.com/@${YOUTUBE_CHANNEL_ID}`}
+              href={`https://youtube.com/channel/${YOUTUBE_CHANNEL_ID}`}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a] hover:border-[#3a3a3a] transition-all text-center group"
@@ -114,18 +114,10 @@ export default function Podcast() {
             </a>
           </div>
 
-          {/* Spotify Embed Example */}
+          {/* Spotify Embed */}
           <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a] mb-8">
             <h3 className="text-2xl font-bold text-[#f7f7f7] mb-6 text-center">Latest Episodes</h3>
-            <div className="aspect-video bg-[#161616] rounded-lg flex items-center justify-center border border-[#2a2a2a]">
-              <div className="text-center text-[#b8b8b8]">
-                <p className="text-lg mb-2">Podcast Player Coming Soon</p>
-                <p className="text-sm">
-                  Configure your Spotify Show ID in /src/app/podcast/page.tsx
-                </p>
-              </div>
-              {/*
-              Uncomment and add your Spotify show ID to enable the embed:
+            <div className="rounded-lg overflow-hidden">
               <iframe
                 src={`https://open.spotify.com/embed/show/${SPOTIFY_SHOW_ID}`}
                 width="100%"
@@ -135,7 +127,6 @@ export default function Podcast() {
                 loading="lazy"
                 className="rounded-lg"
               />
-              */}
             </div>
           </div>
 

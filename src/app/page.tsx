@@ -150,6 +150,73 @@ export default function Home() {
         </div>
       </section>
 
+      {/* FAQ Section */}
+      <section className="bg-[#1a1a1a] py-20 border-y border-[#2a2a2a]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-bold text-[#f7f7f7] mb-16 text-center">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-8">
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                What makes Salt Creek Advisory different from traditional M&A brokers?
+              </h3>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                We don't represent the buyer or the seller. Instead, we facilitate transactions
+                with integrity, ensuring everyone's priorities are heard. This neutral approach
+                builds trust and keeps communication clear throughout the process.
+              </p>
+            </div>
+
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                How long does the typical process take?
+              </h3>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                Every situation is unique. We begin by learning your story, understanding your
+                timeline expectations, and setting realistic milestones. Some transactions move
+                quickly, others require more time to find the right fit. We prioritize alignment
+                over speed.
+              </p>
+            </div>
+
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                Do you work with businesses of all sizes?
+              </h3>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                We focus on privately-held businesses exploring succession planning and exit
+                options. Whether it's a whole business sale, partial sale, or strategic
+                transaction, we help business owners navigate the path forward with trusted
+                guidance.
+              </p>
+            </div>
+
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                How do you ensure confidentiality?
+              </h3>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                Confidentiality is paramount. We use quiet, direct outreach with intentional
+                introductions. All communications are treated with the strictest confidence,
+                and we maintain appropriate confidentiality protocols throughout every engagement.
+              </p>
+            </div>
+
+            <div className="bg-[#1e1e1e] p-8 rounded-lg border border-[#2a2a2a]">
+              <h3 className="text-xl font-semibold text-[#f7f7f7] mb-4">
+                What's the first step to working with you?
+              </h3>
+              <p className="text-[#b8b8b8] leading-relaxed">
+                Start with a conversation. We'll learn about your situation—where the business
+                has been, what matters most to you, and your timeline expectations. From there,
+                we'll discuss if we're the right fit and outline potential next steps together.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="bg-[#1e1e1e] text-[#f7f7f7] py-20 mt-16 border-t border-[#2a2a2a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

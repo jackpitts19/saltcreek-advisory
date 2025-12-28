@@ -34,26 +34,34 @@ export default function Team() {
 
               {/* Profile Content */}
               <div className="flex-1">
-                <h2 className="text-3xl font-bold text-[#f7f7f7] mb-2">Jack</h2>
-                <p className="text-xl text-[#a4a4a4] mb-6">Founder</p>
+                <h2 className="text-3xl font-bold text-[#f7f7f7] mb-2">Jack Pitts</h2>
+                <p className="text-xl text-[#b8b8b8] mb-6">Founder</p>
 
-                <div className="space-y-4 text-[#a4a4a4] leading-relaxed">
+                <div className="space-y-4 text-[#b8b8b8] leading-relaxed">
                   <p>
-                    Based in La Grange Park, Illinois, Salt Creek Advisory was founded on the
-                    principle that M&A transactions deserve better than the typical broker model.
+                    Jack Pitts founded Salt Creek Advisory to bring a different approach to M&A—one
+                    that combines deep financial expertise with modern technology and genuine human connection.
                   </p>
                   <p>
-                    We provide neutral facilitation for business owners exploring succession
-                    planning and exit options, connecting them with private equity firms
-                    seeking thoughtful, aligned opportunities.
+                    A Vanderbilt University graduate, Jack spent years in investment banking and private
+                    equity, working on transactions across industries and learning what truly drives successful
+                    outcomes. That experience revealed a gap in the market: business owners and investors
+                    needed someone who could facilitate transactions with integrity, not just represent
+                    one side or the other.
                   </p>
                   <p>
-                    Every engagement is built on Midwest values: straightforward communication,
-                    integrity, and a genuine commitment to understanding what matters most to you.
+                    Today, Salt Creek Advisory blends cutting-edge AI and data-driven insights with the personal
+                    touch that only comes from understanding each client's unique story. Technology helps us
+                    identify opportunities and streamline processes, but relationships and trust close deals.
+                  </p>
+                  <p>
+                    Based in La Grange Park, Illinois, Jack works with business owners exploring succession
+                    planning and private equity firms seeking thoughtful introductions—always prioritizing
+                    alignment, transparency, and long-term partnerships over quick transactions.
                   </p>
                 </div>
 
-                <div className="mt-8 pt-6 border-t border-[#2a2a2a]">
+                <div className="mt-8 pt-6 border-t border-[#2a2a2a] space-y-3">
                   <a
                     href="mailto:jack@saltcreekadvisory.com"
                     className="text-[#f7f5f2] hover:text-[#f7f7f7] transition-colors inline-flex items-center"
@@ -61,6 +69,19 @@ export default function Team() {
                     <span className="mr-2">@</span>
                     jack@saltcreekadvisory.com
                   </a>
+                  <div>
+                    <a
+                      href="https://www.linkedin.com/in/jack-pitts/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#f7f5f2] hover:text-[#f7f7f7] transition-colors inline-flex items-center"
+                    >
+                      <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                      </svg>
+                      Connect on LinkedIn
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
